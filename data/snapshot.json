@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-30T07:49:18.864636+00:00",
+  "retrieved_at": "2026-12-01T01:44:49.531438+00:00",
   "companies": {
     "NVIDIA": {
       "ticker": "NVDA",
@@ -35,10 +35,6 @@
   "stocks": {
     "NVIDIA": [
       {
-        "date": "2025-11-28",
-        "close": 176.577
-      },
-      {
         "date": "2025-12-01",
         "close": 179.49
       },
@@ -56,7 +52,7 @@
       },
       {
         "date": "2025-12-05",
-        "close": 181.9841
+        "close": 181.9842
       },
       {
         "date": "2025-12-08",
@@ -160,7 +156,7 @@
       },
       {
         "date": "2026-01-14",
-        "close": 182.7125
+        "close": 182.7124
       },
       {
         "date": "2026-01-15",
@@ -216,7 +212,7 @@
       },
       {
         "date": "2026-02-04",
-        "close": 173.7834
+        "close": 173.7833
       },
       {
         "date": "2026-02-05",
@@ -224,7 +220,7 @@
       },
       {
         "date": "2026-02-06",
-        "close": 184.9772
+        "close": 184.9771
       },
       {
         "date": "2026-02-09",
@@ -232,7 +228,7 @@
       },
       {
         "date": "2026-02-10",
-        "close": 188.0999
+        "close": 188.0998
       },
       {
         "date": "2026-02-11",
@@ -308,7 +304,7 @@
       },
       {
         "date": "2026-03-10",
-        "close": 184.3386
+        "close": 184.3387
       },
       {
         "date": "2026-03-11",
@@ -1037,13 +1033,13 @@
       {
         "date": "2026-11-27",
         "close": 150.49
+      },
+      {
+        "date": "2026-11-30",
+        "close": 152.55
       }
     ],
     "Alphabet": [
-      {
-        "date": "2025-11-28",
-        "close": 319.3495
-      },
       {
         "date": "2025-12-01",
         "close": 314.0732
@@ -1106,7 +1102,7 @@
       },
       {
         "date": "2025-12-22",
-        "close": 309.1785
+        "close": 309.1786
       },
       {
         "date": "2025-12-23",
@@ -1118,11 +1114,11 @@
       },
       {
         "date": "2025-12-26",
-        "close": 312.9013
+        "close": 312.9014
       },
       {
         "date": "2025-12-29",
-        "close": 312.9512
+        "close": 312.9513
       },
       {
         "date": "2025-12-30",
@@ -1242,7 +1238,7 @@
       },
       {
         "date": "2026-02-11",
-        "close": 310.3563
+        "close": 310.3562
       },
       {
         "date": "2026-02-12",
@@ -1250,7 +1246,7 @@
       },
       {
         "date": "2026-02-13",
-        "close": 305.1265
+        "close": 305.1264
       },
       {
         "date": "2026-02-17",
@@ -1270,7 +1266,7 @@
       },
       {
         "date": "2026-02-23",
-        "close": 310.8853
+        "close": 310.8852
       },
       {
         "date": "2026-02-24",
@@ -1286,7 +1282,7 @@
       },
       {
         "date": "2026-02-27",
-        "close": 311.1548
+        "close": 311.1547
       },
       {
         "date": "2026-03-02",
@@ -1298,11 +1294,11 @@
       },
       {
         "date": "2026-03-04",
-        "close": 302.5414
+        "close": 302.5415
       },
       {
         "date": "2026-03-05",
-        "close": 300.2958
+        "close": 300.2959
       },
       {
         "date": "2026-03-06",
@@ -1382,7 +1378,7 @@
       },
       {
         "date": "2026-04-02",
-        "close": 295.4035
+        "close": 295.4036
       },
       {
         "date": "2026-04-06",
@@ -1446,15 +1442,15 @@
       },
       {
         "date": "2026-04-27",
-        "close": 349.906
+        "close": 349.9059
       },
       {
         "date": "2026-04-28",
-        "close": 349.3467
+        "close": 349.3466
       },
       {
         "date": "2026-04-29",
-        "close": 349.5064
+        "close": 349.5065
       },
       {
         "date": "2026-04-30",
@@ -1530,7 +1526,7 @@
       },
       {
         "date": "2026-05-27",
-        "close": 388.3483
+        "close": 388.3482
       },
       {
         "date": "2026-05-28",
@@ -2043,13 +2039,13 @@
       {
         "date": "2026-11-27",
         "close": 274.96
+      },
+      {
+        "date": "2026-11-30",
+        "close": 295.16
       }
     ],
     "Apple": [
-      {
-        "date": "2025-11-28",
-        "close": 277.8819
-      },
       {
         "date": "2025-12-01",
         "close": 282.1172
@@ -2092,7 +2088,7 @@
       },
       {
         "date": "2025-12-15",
-        "close": 273.1583
+        "close": 273.1584
       },
       {
         "date": "2025-12-16",
@@ -2116,7 +2112,7 @@
       },
       {
         "date": "2025-12-23",
-        "close": 271.4145
+        "close": 271.4144
       },
       {
         "date": "2025-12-24",
@@ -2136,11 +2132,11 @@
       },
       {
         "date": "2025-12-31",
-        "close": 270.9162
+        "close": 270.9161
       },
       {
         "date": "2026-01-02",
-        "close": 270.0692
+        "close": 270.0691
       },
       {
         "date": "2026-01-05",
@@ -2176,7 +2172,7 @@
       },
       {
         "date": "2026-01-15",
-        "close": 257.3136
+        "close": 257.3135
       },
       {
         "date": "2026-01-16",
@@ -2196,7 +2192,7 @@
       },
       {
         "date": "2026-01-23",
-        "close": 247.1789
+        "close": 247.1788
       },
       {
         "date": "2026-01-26",
@@ -2204,7 +2200,7 @@
       },
       {
         "date": "2026-01-27",
-        "close": 257.3733
+        "close": 257.3734
       },
       {
         "date": "2026-01-28",
@@ -2376,7 +2372,7 @@
       },
       {
         "date": "2026-03-30",
-        "close": 246.0038
+        "close": 246.0037
       },
       {
         "date": "2026-03-31",
@@ -2388,7 +2384,7 @@
       },
       {
         "date": "2026-04-02",
-        "close": 255.2702
+        "close": 255.2701
       },
       {
         "date": "2026-04-06",
@@ -2432,7 +2428,7 @@
       },
       {
         "date": "2026-04-20",
-        "close": 272.3566
+        "close": 272.3567
       },
       {
         "date": "2026-04-21",
@@ -2460,7 +2456,7 @@
       },
       {
         "date": "2026-04-29",
-        "close": 269.484
+        "close": 269.4839
       },
       {
         "date": "2026-04-30",
@@ -3049,6 +3045,10 @@
       {
         "date": "2026-11-27",
         "close": 358.54
+      },
+      {
+        "date": "2026-11-30",
+        "close": 354.0
       }
     ]
   },
@@ -4684,6 +4684,20 @@
     "NVIDIA": [
       {
         "company": "NVIDIA",
+        "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+        "published": "Mon, 30 Nov 2026 17:00:00 GMT",
+        "source_feed": "https://nvidianews.nvidia.com/rss.xml"
+      },
+      {
+        "company": "NVIDIA",
+        "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+        "published": "Mon, 30 Nov 2026 14:00:00 GMT",
+        "source_feed": "https://nvidianews.nvidia.com/rss.xml"
+      },
+      {
+        "company": "NVIDIA",
         "title": "Come for the Games, Stay for the Community With GeForce NOW",
         "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
         "published": "Thu, 26 Nov 2026 14:00:22 GMT",
@@ -4807,23 +4821,30 @@
         "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
         "published": "Mon, 16 Nov 2026 16:00:11 GMT",
         "source_feed": "https://nvidianews.nvidia.com/rss.xml"
-      },
-      {
-        "company": "NVIDIA",
-        "title": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
-        "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
-        "published": "Mon, 16 Nov 2026 16:00:01 GMT",
-        "source_feed": "https://nvidianews.nvidia.com/rss.xml"
-      },
-      {
-        "company": "NVIDIA",
-        "title": "NVIDIA Announces Collaboration With IBM and Fermi National Accelerator Laboratory to Launch Quantum-Classical Codesign Platform, Plus Error-Correction Breakthrough to Advance Practical Quantum Computing",
-        "url": "https://nvidianews.nvidia.com/news/nvidia-announces-collaboration-with-ibm-and-fermi-national-accelerator-laboratory-to-launch-quantum-classical-codesign-platform-plus-error-correction-breakthrough-to-advance-practical-quantum-computing",
-        "published": "Mon, 16 Nov 2026 16:00:00 GMT",
-        "source_feed": "https://nvidianews.nvidia.com/rss.xml"
       }
     ],
     "Alphabet": [
+      {
+        "company": "Alphabet",
+        "title": "What this year’s Black Friday trends say about how people shop",
+        "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+        "published": "Mon, 30 Nov 2026 19:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "How agents are reshaping software engineering",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "We're rolling out a new model training control for Search Services History.",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "published": "Mon, 30 Nov 2026 15:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
       {
         "company": "Alphabet",
         "title": "15 years of investing in Colombia’s talent and future",
@@ -4938,34 +4959,41 @@
       },
       {
         "company": "Alphabet",
-        "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-        "published": "Thu, 19 Nov 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Small businesses, big results: How teams scale with AI",
-        "url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories/",
-        "published": "Thu, 19 Nov 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Let Gemini tackle repetitive chores on your Mac",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
-        "published": "Thu, 19 Nov 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Build strategic A/B tests to grow your ad performance.",
-        "url": "https://blog.google/products/ads-commerce/ads-decoded-ab-testing/",
+        "title": "Genie 4 is now available on the Gemini API.",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
         "published": "Thu, 19 Nov 2026 17:00:00 +0000",
         "source_feed": "https://blog.google/rss/"
       }
     ],
     "Apple": [
+      {
+        "company": "Apple",
+        "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+        "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+        "published": "2026-11-30T15:59:04.228Z",
+        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
+      },
+      {
+        "company": "Apple",
+        "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+        "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+        "published": "2026-11-30T15:29:05.869Z",
+        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
+      },
+      {
+        "company": "Apple",
+        "title": "Apple partnerships expand access to news content in Siri AI responses",
+        "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+        "published": "2026-11-30T13:59:02.871Z",
+        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
+      },
+      {
+        "company": "Apple",
+        "title": "Apple unveils all-new (RED) collection of products",
+        "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+        "published": "2026-11-30T12:59:11.580Z",
+        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
+      },
       {
         "company": "Apple",
         "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
@@ -5077,37 +5105,30 @@
         "url": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/",
         "published": "2026-10-26T18:37:30.189Z",
         "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
-      },
-      {
-        "company": "Apple",
-        "title": "Apple gives iPad mini its biggest update ever",
-        "url": "https://www.apple.com/newsroom/2026/10/apple-gives-ipad-mini-its-biggest-update-ever/",
-        "published": "2026-10-26T13:00:22.904Z",
-        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
-      },
-      {
-        "company": "Apple",
-        "title": "iPhone Duo arrives at Apple Store locations worldwide",
-        "url": "https://www.apple.com/newsroom/2026/10/iphone-duo-arrives-at-apple-store-locations-worldwide/",
-        "published": "2026-10-23T06:10:35.677Z",
-        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
-      },
-      {
-        "company": "Apple",
-        "title": "Formula 1® United States Grand Prix™ streams live on Apple TV this weekend",
-        "url": "https://www.apple.com/newsroom/2026/10/formula-1-united-states-grand-prix-streams-live-on-apple-tv-this-weekend/",
-        "published": "2026-10-22T12:59:11.281Z",
-        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
-      },
-      {
-        "company": "Apple",
-        "title": "Developers bring incredible new app experiences to iPhone Duo",
-        "url": "https://www.apple.com/newsroom/2026/10/developers-bring-incredible-new-app-experiences-to-iphone-duo/",
-        "published": "2026-10-22T11:59:15.686Z",
-        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
       }
     ],
     "OpenAI": [
+      {
+        "company": "OpenAI",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+        "source_feed": "https://openai.com/news/rss.xml"
+      },
+      {
+        "company": "OpenAI",
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "published": "Mon, 30 Nov 2026 00:00:00 GMT",
+        "source_feed": "https://openai.com/news/rss.xml"
+      },
+      {
+        "company": "OpenAI",
+        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "published": "Mon, 30 Nov 2026 00:00:00 GMT",
+        "source_feed": "https://openai.com/news/rss.xml"
+      },
       {
         "company": "OpenAI",
         "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -5131,15 +5152,15 @@
       },
       {
         "company": "OpenAI",
-        "title": "How iFood scales coding agents across 15,000 repositories",
-        "url": "https://openai.com/business/customer-stories/ifood",
+        "title": "Clay helps sales teams win with Codex and ChatGPT",
+        "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
         "published": "Tue, 24 Nov 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
       {
         "company": "OpenAI",
-        "title": "Clay helps sales teams win with Codex and ChatGPT",
-        "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+        "title": "How iFood scales coding agents across 15,000 repositories",
+        "url": "https://openai.com/business/customer-stories/ifood",
         "published": "Tue, 24 Nov 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
@@ -5201,13 +5222,6 @@
       },
       {
         "company": "OpenAI",
-        "title": "See PR scans in action",
-        "url": "https://openai.com/business/learn/pr-scans-demo",
-        "published": "Thu, 19 Nov 2026 00:00:00 GMT",
-        "source_feed": "https://openai.com/news/rss.xml"
-      },
-      {
-        "company": "OpenAI",
         "title": "Deploying Daybreak Red",
         "url": "https://openai.com/business/learn/deploying-daybreak-red",
         "published": "Thu, 19 Nov 2026 00:00:00 GMT",
@@ -5215,8 +5229,8 @@
       },
       {
         "company": "OpenAI",
-        "title": "Explore the Codex Security Plugin",
-        "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+        "title": "See PR scans in action",
+        "url": "https://openai.com/business/learn/pr-scans-demo",
         "published": "Thu, 19 Nov 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
@@ -5224,6 +5238,13 @@
         "company": "OpenAI",
         "title": "Get started with Daybreak Blue",
         "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+        "published": "Thu, 19 Nov 2026 00:00:00 GMT",
+        "source_feed": "https://openai.com/news/rss.xml"
+      },
+      {
+        "company": "OpenAI",
+        "title": "Explore the Codex Security Plugin",
+        "url": "https://openai.com/business/learn/codex-security-plugin-demo",
         "published": "Thu, 19 Nov 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
@@ -5330,27 +5351,6 @@
         "title": "Science at the Frontier: How scientists use ChatGPT",
         "url": "https://openai.com/index/science-at-the-frontier",
         "published": "Mon, 16 Nov 2026 12:00:00 GMT",
-        "source_feed": "https://openai.com/news/rss.xml"
-      },
-      {
-        "company": "OpenAI",
-        "title": "How Revolut raises ambition without lowering the bar",
-        "url": "https://openai.com/business/customer-stories/revolut",
-        "published": "Mon, 16 Nov 2026 09:30:00 GMT",
-        "source_feed": "https://openai.com/news/rss.xml"
-      },
-      {
-        "company": "OpenAI",
-        "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-        "url": "https://openai.com/index/lvmh-media-division-partnership",
-        "published": "Mon, 16 Nov 2026 09:00:00 GMT",
-        "source_feed": "https://openai.com/news/rss.xml"
-      },
-      {
-        "company": "OpenAI",
-        "title": "Our first phase of embedded assessments",
-        "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-        "published": "Mon, 16 Nov 2026 08:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       }
     ]
