@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-08T01:46:51.780831+00:00",
+  "retrieved_at": "2026-12-08T18:02:29.841138+00:00",
   "companies": {
     "NVIDIA": {
       "ticker": "NVDA",
@@ -76,7 +76,7 @@
       },
       {
         "date": "2025-12-22",
-        "close": 182.9688
+        "close": 182.9687
       },
       {
         "date": "2025-12-23",
@@ -340,7 +340,7 @@
       },
       {
         "date": "2026-03-30",
-        "close": 164.5303
+        "close": 164.5304
       },
       {
         "date": "2026-03-31",
@@ -424,7 +424,7 @@
       },
       {
         "date": "2026-04-29",
-        "close": 208.4396
+        "close": 208.4397
       },
       {
         "date": "2026-04-30",
@@ -444,7 +444,7 @@
       },
       {
         "date": "2026-05-06",
-        "close": 207.0251
+        "close": 207.0252
       },
       {
         "date": "2026-05-07",
@@ -572,7 +572,7 @@
       },
       {
         "date": "2026-06-23",
-        "close": 199.4976
+        "close": 199.4975
       },
       {
         "date": "2026-06-24",
@@ -640,7 +640,7 @@
       },
       {
         "date": "2026-07-17",
-        "close": 202.26
+        "close": 202.2601
       },
       {
         "date": "2026-07-20",
@@ -720,7 +720,7 @@
       },
       {
         "date": "2026-08-14",
-        "close": 224.5495
+        "close": 224.5494
       },
       {
         "date": "2026-08-17",
@@ -1033,1008 +1033,1024 @@
       {
         "date": "2026-12-04",
         "close": 138.81
+      },
+      {
+        "date": "2026-12-07",
+        "close": 130.87
+      },
+      {
+        "date": "2026-12-08",
+        "close": 131.16
       }
     ],
     "Alphabet": [
       {
         "date": "2025-12-08",
-        "close": 313.1109
+        "close": 312.8696
       },
       {
         "date": "2025-12-09",
-        "close": 316.4644
+        "close": 316.2205
       },
       {
         "date": "2025-12-10",
-        "close": 319.5883
+        "close": 319.342
       },
       {
         "date": "2025-12-11",
-        "close": 311.8234
+        "close": 311.583
       },
       {
         "date": "2025-12-12",
-        "close": 308.6895
+        "close": 308.4515
       },
       {
         "date": "2025-12-15",
-        "close": 307.6216
+        "close": 307.3845
       },
       {
         "date": "2025-12-16",
-        "close": 305.9748
+        "close": 305.7389
       },
       {
         "date": "2025-12-17",
-        "close": 296.1439
+        "close": 295.9156
       },
       {
         "date": "2025-12-18",
-        "close": 301.8728
+        "close": 301.64
       },
       {
         "date": "2025-12-19",
-        "close": 306.5637
+        "close": 306.3273
       },
       {
         "date": "2025-12-22",
-        "close": 309.1786
+        "close": 308.9402
       },
       {
         "date": "2025-12-23",
-        "close": 313.7397
+        "close": 313.4979
       },
       {
         "date": "2025-12-24",
-        "close": 313.4802
+        "close": 313.2385
       },
       {
         "date": "2025-12-26",
-        "close": 312.9014
+        "close": 312.6602
       },
       {
         "date": "2025-12-29",
-        "close": 312.9513
+        "close": 312.71
       },
       {
         "date": "2025-12-30",
-        "close": 313.2407
+        "close": 312.9992
       },
       {
         "date": "2025-12-31",
-        "close": 312.3923
+        "close": 312.1515
       },
       {
         "date": "2026-01-02",
-        "close": 314.5381
+        "close": 314.2957
       },
       {
         "date": "2026-01-05",
-        "close": 315.9254
+        "close": 315.6819
       },
       {
         "date": "2026-01-06",
-        "close": 313.7297
+        "close": 313.4879
       },
       {
         "date": "2026-01-07",
-        "close": 321.3549
+        "close": 321.1072
       },
       {
         "date": "2026-01-08",
-        "close": 324.8082
+        "close": 324.5578
       },
       {
         "date": "2026-01-09",
-        "close": 327.9321
+        "close": 327.6793
       },
       {
         "date": "2026-01-12",
-        "close": 331.2157
+        "close": 330.9603
       },
       {
         "date": "2026-01-13",
-        "close": 335.3177
+        "close": 335.0592
       },
       {
         "date": "2026-01-14",
-        "close": 335.188
+        "close": 334.9296
       },
       {
         "date": "2026-01-15",
-        "close": 332.1339
+        "close": 331.8779
       },
       {
         "date": "2026-01-16",
-        "close": 329.3593
+        "close": 329.1054
       },
       {
         "date": "2026-01-20",
-        "close": 321.3748
+        "close": 321.1271
       },
       {
         "date": "2026-01-21",
-        "close": 327.7425
+        "close": 327.4898
       },
       {
         "date": "2026-01-22",
-        "close": 329.8983
+        "close": 329.644
       },
       {
         "date": "2026-01-23",
-        "close": 327.2933
+        "close": 327.041
       },
       {
         "date": "2026-01-26",
-        "close": 332.613
+        "close": 332.3566
       },
       {
         "date": "2026-01-27",
-        "close": 333.9005
+        "close": 333.6431
       },
       {
         "date": "2026-01-28",
-        "close": 335.3576
+        "close": 335.0991
       },
       {
         "date": "2026-01-29",
-        "close": 337.5933
+        "close": 337.333
       },
       {
         "date": "2026-01-30",
-        "close": 337.3438
+        "close": 337.0837
       },
       {
         "date": "2026-02-02",
-        "close": 343.0227
+        "close": 342.7583
       },
       {
         "date": "2026-02-03",
-        "close": 339.0504
+        "close": 338.7891
       },
       {
         "date": "2026-02-04",
-        "close": 332.3934
+        "close": 332.1371
       },
       {
         "date": "2026-02-05",
-        "close": 330.6069
+        "close": 330.352
       },
       {
         "date": "2026-02-06",
-        "close": 322.2332
+        "close": 321.9848
       },
       {
         "date": "2026-02-09",
-        "close": 323.6903
+        "close": 323.4408
       },
       {
         "date": "2026-02-10",
-        "close": 317.9615
+        "close": 317.7164
       },
       {
         "date": "2026-02-11",
-        "close": 310.3562
+        "close": 310.117
       },
       {
         "date": "2026-02-12",
-        "close": 308.4001
+        "close": 308.1624
       },
       {
         "date": "2026-02-13",
-        "close": 305.1264
+        "close": 304.8912
       },
       {
         "date": "2026-02-17",
-        "close": 301.4336
+        "close": 301.2013
       },
       {
         "date": "2026-02-18",
-        "close": 302.7411
+        "close": 302.5077
       },
       {
         "date": "2026-02-19",
-        "close": 302.262
+        "close": 302.029
       },
       {
         "date": "2026-02-20",
-        "close": 314.3685
+        "close": 314.1262
       },
       {
         "date": "2026-02-23",
-        "close": 310.8852
+        "close": 310.6456
       },
       {
         "date": "2026-02-24",
-        "close": 310.2964
+        "close": 310.0572
       },
       {
         "date": "2026-02-25",
-        "close": 312.2925
+        "close": 312.0518
       },
       {
         "date": "2026-02-26",
-        "close": 306.7832
+        "close": 306.5467
       },
       {
         "date": "2026-02-27",
-        "close": 311.1547
+        "close": 310.9149
       },
       {
         "date": "2026-03-02",
-        "close": 305.9249
+        "close": 305.689
       },
       {
         "date": "2026-03-03",
-        "close": 302.9906
+        "close": 302.757
       },
       {
         "date": "2026-03-04",
-        "close": 302.5415
+        "close": 302.3083
       },
       {
         "date": "2026-03-05",
-        "close": 300.2959
+        "close": 300.0644
       },
       {
         "date": "2026-03-06",
-        "close": 297.9404
+        "close": 297.7107
       },
       {
         "date": "2026-03-09",
-        "close": 305.9804
+        "close": 305.7445
       },
       {
         "date": "2026-03-10",
-        "close": 306.6596
+        "close": 306.4232
       },
       {
         "date": "2026-03-11",
-        "close": 308.3176
+        "close": 308.0799
       },
       {
         "date": "2026-03-12",
-        "close": 303.1739
+        "close": 302.9402
       },
       {
         "date": "2026-03-13",
-        "close": 301.9055
+        "close": 301.6728
       },
       {
         "date": "2026-03-16",
-        "close": 305.1814
+        "close": 304.9462
       },
       {
         "date": "2026-03-17",
-        "close": 310.5348
+        "close": 310.2954
       },
       {
         "date": "2026-03-18",
-        "close": 307.3088
+        "close": 307.0719
       },
       {
         "date": "2026-03-19",
-        "close": 306.7495
+        "close": 306.513
       },
       {
         "date": "2026-03-20",
-        "close": 300.6271
+        "close": 300.3954
       },
       {
         "date": "2026-03-23",
-        "close": 301.6858
+        "close": 301.4532
       },
       {
         "date": "2026-03-24",
-        "close": 290.0802
+        "close": 289.8566
       },
       {
         "date": "2026-03-25",
-        "close": 290.5695
+        "close": 290.3456
       },
       {
         "date": "2026-03-26",
-        "close": 280.572
+        "close": 280.3557
       },
       {
         "date": "2026-03-27",
-        "close": 274.0001
+        "close": 273.7889
       },
       {
         "date": "2026-03-30",
-        "close": 273.1612
+        "close": 272.9506
       },
       {
         "date": "2026-03-31",
-        "close": 287.2037
+        "close": 286.9823
       },
       {
         "date": "2026-04-01",
-        "close": 297.0216
+        "close": 296.7926
       },
       {
         "date": "2026-04-02",
-        "close": 295.4036
+        "close": 295.1758
       },
       {
         "date": "2026-04-06",
-        "close": 299.6183
+        "close": 299.3874
       },
       {
         "date": "2026-04-07",
-        "close": 305.0815
+        "close": 304.8464
       },
       {
         "date": "2026-04-08",
-        "close": 316.9269
+        "close": 316.6826
       },
       {
         "date": "2026-04-09",
-        "close": 318.0954
+        "close": 317.8502
       },
       {
         "date": "2026-04-10",
-        "close": 316.847
+        "close": 316.6027
       },
       {
         "date": "2026-04-13",
-        "close": 320.9119
+        "close": 320.6646
       },
       {
         "date": "2026-04-14",
-        "close": 332.4976
+        "close": 332.2412
       },
       {
         "date": "2026-04-15",
-        "close": 336.7023
+        "close": 336.4428
       },
       {
         "date": "2026-04-16",
-        "close": 335.6037
+        "close": 335.345
       },
       {
         "date": "2026-04-17",
-        "close": 341.2567
+        "close": 340.9936
       },
       {
         "date": "2026-04-20",
-        "close": 337.002
+        "close": 336.7422
       },
       {
         "date": "2026-04-21",
-        "close": 331.8783
+        "close": 331.6225
       },
       {
         "date": "2026-04-22",
-        "close": 338.8996
+        "close": 338.6384
       },
       {
         "date": "2026-04-23",
-        "close": 338.4702
+        "close": 338.2093
       },
       {
         "date": "2026-04-24",
-        "close": 343.9733
+        "close": 343.7082
       },
       {
         "date": "2026-04-27",
-        "close": 349.9059
+        "close": 349.6362
       },
       {
         "date": "2026-04-28",
-        "close": 349.3466
+        "close": 349.0774
       },
       {
         "date": "2026-04-29",
-        "close": 349.5065
+        "close": 349.237
       },
       {
         "date": "2026-04-30",
-        "close": 384.3232
+        "close": 384.027
       },
       {
         "date": "2026-05-01",
-        "close": 385.2122
+        "close": 384.9153
       },
       {
         "date": "2026-05-04",
-        "close": 382.7752
+        "close": 382.4801
       },
       {
         "date": "2026-05-05",
-        "close": 387.9488
+        "close": 387.6497
       },
       {
         "date": "2026-05-06",
-        "close": 397.5469
+        "close": 397.2404
       },
       {
         "date": "2026-05-07",
-        "close": 397.4969
+        "close": 397.1905
       },
       {
         "date": "2026-05-08",
-        "close": 400.3034
+        "close": 399.9948
       },
       {
         "date": "2026-05-11",
-        "close": 388.1585
+        "close": 387.8593
       },
       {
         "date": "2026-05-12",
-        "close": 386.8701
+        "close": 386.5719
       },
       {
         "date": "2026-05-13",
-        "close": 402.1212
+        "close": 401.8112
       },
       {
         "date": "2026-05-14",
-        "close": 400.5731
+        "close": 400.2643
       },
       {
         "date": "2026-05-15",
-        "close": 396.2884
+        "close": 395.9829
       },
       {
         "date": "2026-05-18",
-        "close": 396.4482
+        "close": 396.1426
       },
       {
         "date": "2026-05-19",
-        "close": 387.1797
+        "close": 386.8813
       },
       {
         "date": "2026-05-20",
-        "close": 388.4282
+        "close": 388.1288
       },
       {
         "date": "2026-05-21",
-        "close": 387.1797
+        "close": 386.8813
       },
       {
         "date": "2026-05-22",
-        "close": 382.4955
+        "close": 382.2007
       },
       {
         "date": "2026-05-26",
-        "close": 388.3982
+        "close": 388.0988
       },
       {
         "date": "2026-05-27",
-        "close": 388.3482
+        "close": 388.0489
       },
       {
         "date": "2026-05-28",
-        "close": 389.6467
+        "close": 389.3463
       },
       {
         "date": "2026-05-29",
-        "close": 379.8688
+        "close": 379.576
       },
       {
         "date": "2026-06-01",
-        "close": 375.9037
+        "close": 375.614
       },
       {
         "date": "2026-06-02",
-        "close": 361.4017
+        "close": 361.1231
       },
       {
         "date": "2026-06-03",
-        "close": 358.5452
+        "close": 358.2688
       },
       {
         "date": "2026-06-04",
-        "close": 371.7289
+        "close": 371.4424
       },
       {
         "date": "2026-06-05",
-        "close": 368.0734
+        "close": 367.7897
       },
       {
         "date": "2026-06-08",
-        "close": 363.0766
+        "close": 362.7968
       },
       {
         "date": "2026-06-09",
-        "close": 364.026
+        "close": 363.7454
       },
       {
         "date": "2026-06-10",
-        "close": 356.1511
+        "close": 355.8765
       },
       {
         "date": "2026-06-11",
-        "close": 357.5402
+        "close": 357.2646
       },
       {
         "date": "2026-06-12",
-        "close": 359.4489
+        "close": 359.1719
       },
       {
         "date": "2026-06-15",
-        "close": 369.1128
+        "close": 368.8282
       },
       {
         "date": "2026-06-16",
-        "close": 373.0103
+        "close": 372.7227
       },
       {
         "date": "2026-06-17",
-        "close": 363.5563
+        "close": 363.2761
       },
       {
         "date": "2026-06-18",
-        "close": 367.7936
+        "close": 367.5101
       },
       {
         "date": "2026-06-22",
-        "close": 349.4554
+        "close": 349.186
       },
       {
         "date": "2026-06-23",
-        "close": 345.9077
+        "close": 345.641
       },
       {
         "date": "2026-06-24",
-        "close": 345.0682
+        "close": 344.8022
       },
       {
         "date": "2026-06-25",
-        "close": 343.4892
+        "close": 343.2244
       },
       {
         "date": "2026-06-26",
-        "close": 337.1733
+        "close": 336.9134
       },
       {
         "date": "2026-06-29",
-        "close": 353.4228
+        "close": 353.1504
       },
       {
         "date": "2026-06-30",
-        "close": 357.1404
+        "close": 356.8651
       },
       {
         "date": "2026-07-01",
-        "close": 360.978
+        "close": 360.6997
       },
       {
         "date": "2026-07-02",
-        "close": 359.6788
+        "close": 359.4016
       },
       {
         "date": "2026-07-06",
-        "close": 366.2246
+        "close": 365.9423
       },
       {
         "date": "2026-07-07",
-        "close": 366.7942
+        "close": 366.5115
       },
       {
         "date": "2026-07-08",
-        "close": 361.6875
+        "close": 361.4087
       },
       {
         "date": "2026-07-09",
-        "close": 358.6595
+        "close": 358.383
       },
       {
         "date": "2026-07-10",
-        "close": 356.9506
+        "close": 356.6754
       },
       {
         "date": "2026-07-13",
-        "close": 352.2836
+        "close": 352.012
       },
       {
         "date": "2026-07-14",
-        "close": 359.2791
+        "close": 359.0021
       },
       {
         "date": "2026-07-15",
-        "close": 370.6818
+        "close": 370.396
       },
       {
         "date": "2026-07-16",
-        "close": 354.2323
+        "close": 353.9592
       },
       {
         "date": "2026-07-17",
-        "close": 346.5472
+        "close": 346.2801
       },
       {
         "date": "2026-07-20",
-        "close": 351.7639
+        "close": 351.4927
       },
       {
         "date": "2026-07-21",
-        "close": 346.927
+        "close": 346.6596
       },
       {
         "date": "2026-07-22",
-        "close": 341.8702
+        "close": 341.6067
       },
       {
         "date": "2026-07-23",
-        "close": 317.4859
+        "close": 317.2412
       },
       {
         "date": "2026-07-24",
-        "close": 319.5346
+        "close": 319.2883
       },
       {
         "date": "2026-07-27",
-        "close": 326.3502
+        "close": 326.0987
       },
       {
         "date": "2026-07-28",
-        "close": 333.4956
+        "close": 333.2386
       },
       {
         "date": "2026-07-29",
-        "close": 336.4937
+        "close": 336.2343
       },
       {
         "date": "2026-07-30",
-        "close": 333.4457
+        "close": 333.1886
       },
       {
         "date": "2026-07-31",
-        "close": 355.9012
+        "close": 355.6269
       },
       {
         "date": "2026-08-03",
-        "close": 373.2701
+        "close": 372.9823
       },
       {
         "date": "2026-08-04",
-        "close": 377.4074
+        "close": 377.1165
       },
       {
         "date": "2026-08-05",
-        "close": 362.1972
+        "close": 361.918
       },
       {
         "date": "2026-08-06",
-        "close": 357.5202
+        "close": 357.2446
       },
       {
         "date": "2026-08-07",
-        "close": 354.0724
+        "close": 353.7994
       },
       {
         "date": "2026-08-10",
-        "close": 357.2903
+        "close": 357.0149
       },
       {
         "date": "2026-08-11",
-        "close": 343.5791
+        "close": 343.3143
       },
       {
         "date": "2026-08-12",
-        "close": 343.3193
+        "close": 343.0547
       },
       {
         "date": "2026-08-13",
-        "close": 346.1375
+        "close": 345.8707
       },
       {
         "date": "2026-08-14",
-        "close": 345.6778
+        "close": 345.4113
       },
       {
         "date": "2026-08-17",
-        "close": 343.779
+        "close": 343.514
       },
       {
         "date": "2026-08-18",
-        "close": 343.9789
+        "close": 343.7138
       },
       {
         "date": "2026-08-19",
-        "close": 344.4986
+        "close": 344.233
       },
       {
         "date": "2026-08-20",
-        "close": 340.4512
+        "close": 340.1888
       },
       {
         "date": "2026-08-21",
-        "close": 344.5985
+        "close": 344.3329
       },
       {
         "date": "2026-08-24",
-        "close": 347.8364
+        "close": 347.5683
       },
       {
         "date": "2026-08-25",
-        "close": 346.7371
+        "close": 346.4698
       },
       {
         "date": "2026-08-26",
-        "close": 341.7803
+        "close": 341.5168
       },
       {
         "date": "2026-08-27",
-        "close": 340.4312
+        "close": 340.1687
       },
       {
         "date": "2026-08-28",
-        "close": 346.3674
+        "close": 346.1003
       },
       {
         "date": "2026-08-31",
-        "close": 339.132
+        "close": 338.8706
       },
       {
         "date": "2026-09-01",
-        "close": 334.8048
+        "close": 334.5467
       },
       {
         "date": "2026-09-02",
-        "close": 336.9034
+        "close": 336.6437
       },
       {
         "date": "2026-09-03",
-        "close": 342.26
+        "close": 341.9962
       },
       {
         "date": "2026-09-04",
-        "close": 338.46
+        "close": 338.1991
       },
       {
         "date": "2026-09-08",
-        "close": 338.36
+        "close": 338.0992
       },
       {
         "date": "2026-09-09",
-        "close": 330.65
+        "close": 330.3951
       },
       {
         "date": "2026-09-10",
-        "close": 332.6
+        "close": 332.3436
       },
       {
         "date": "2026-09-11",
-        "close": 338.5
+        "close": 338.2391
       },
       {
         "date": "2026-09-14",
-        "close": 349.39
+        "close": 349.1207
       },
       {
         "date": "2026-09-15",
-        "close": 344.98
+        "close": 344.7141
       },
       {
         "date": "2026-09-16",
-        "close": 342.87
+        "close": 342.6057
       },
       {
         "date": "2026-09-17",
-        "close": 347.33
+        "close": 347.0623
       },
       {
         "date": "2026-09-18",
-        "close": 349.54
+        "close": 349.2706
       },
       {
         "date": "2026-09-21",
-        "close": 354.97
+        "close": 354.6964
       },
       {
         "date": "2026-09-22",
-        "close": 351.16
+        "close": 350.8893
       },
       {
         "date": "2026-09-23",
-        "close": 337.83
+        "close": 337.5695
       },
       {
         "date": "2026-09-24",
-        "close": 342.36
+        "close": 342.0961
       },
       {
         "date": "2026-09-25",
-        "close": 343.92
+        "close": 343.6549
       },
       {
         "date": "2026-09-28",
-        "close": 342.75
+        "close": 342.4858
       },
       {
         "date": "2026-09-29",
-        "close": 340.92
+        "close": 340.6572
       },
       {
         "date": "2026-09-30",
-        "close": 344.08
+        "close": 343.8148
       },
       {
         "date": "2026-10-01",
-        "close": 338.24
+        "close": 337.9792
       },
       {
         "date": "2026-10-02",
-        "close": 343.5
+        "close": 343.2352
       },
       {
         "date": "2026-10-05",
-        "close": 346.47
+        "close": 346.2029
       },
       {
         "date": "2026-10-06",
-        "close": 347.68
+        "close": 347.412
       },
       {
         "date": "2026-10-07",
-        "close": 350.5
+        "close": 350.2298
       },
       {
         "date": "2026-10-08",
-        "close": 348.29
+        "close": 348.0215
       },
       {
         "date": "2026-10-09",
-        "close": 351.66
+        "close": 351.3889
       },
       {
         "date": "2026-10-12",
-        "close": 352.72
+        "close": 352.4481
       },
       {
         "date": "2026-10-13",
-        "close": 353.78
+        "close": 353.5073
       },
       {
         "date": "2026-10-14",
-        "close": 347.64
+        "close": 347.372
       },
       {
         "date": "2026-10-15",
-        "close": 349.22
+        "close": 348.9508
       },
       {
         "date": "2026-10-16",
-        "close": 340.59
+        "close": 340.3275
       },
       {
         "date": "2026-10-19",
-        "close": 344.18
+        "close": 343.9147
       },
       {
         "date": "2026-10-20",
-        "close": 340.28
+        "close": 340.0177
       },
       {
         "date": "2026-10-21",
-        "close": 334.76
+        "close": 334.502
       },
       {
         "date": "2026-10-22",
-        "close": 324.22
+        "close": 323.9701
       },
       {
         "date": "2026-10-23",
-        "close": 320.21
+        "close": 319.9632
       },
       {
         "date": "2026-10-26",
-        "close": 316.8
+        "close": 316.5558
       },
       {
         "date": "2026-10-27",
-        "close": 320.58
+        "close": 320.3329
       },
       {
         "date": "2026-10-28",
-        "close": 324.89
+        "close": 324.6396
       },
       {
         "date": "2026-10-29",
-        "close": 283.82
+        "close": 283.6012
       },
       {
         "date": "2026-10-30",
-        "close": 279.84
+        "close": 279.6243
       },
       {
         "date": "2026-11-02",
-        "close": 278.99
+        "close": 278.7749
       },
       {
         "date": "2026-11-03",
-        "close": 280.03
+        "close": 279.8141
       },
       {
         "date": "2026-11-04",
-        "close": 288.93
+        "close": 288.7073
       },
       {
         "date": "2026-11-05",
-        "close": 282.57
+        "close": 282.3522
       },
       {
         "date": "2026-11-06",
-        "close": 284.78
+        "close": 284.5605
       },
       {
         "date": "2026-11-09",
-        "close": 288.15
+        "close": 287.9279
       },
       {
         "date": "2026-11-10",
-        "close": 287.38
+        "close": 287.1585
       },
       {
         "date": "2026-11-11",
-        "close": 293.45
+        "close": 293.2238
       },
       {
         "date": "2026-11-12",
-        "close": 298.7
+        "close": 298.4698
       },
       {
         "date": "2026-11-13",
-        "close": 295.77
+        "close": 295.542
       },
       {
         "date": "2026-11-16",
-        "close": 283.72
+        "close": 283.5013
       },
       {
         "date": "2026-11-17",
-        "close": 280.2
+        "close": 279.984
       },
       {
         "date": "2026-11-18",
-        "close": 282.44
+        "close": 282.2223
       },
       {
         "date": "2026-11-19",
-        "close": 272.66
+        "close": 272.4498
       },
       {
         "date": "2026-11-20",
-        "close": 265.29
+        "close": 265.0855
       },
       {
         "date": "2026-11-23",
-        "close": 282.1
+        "close": 281.8825
       },
       {
         "date": "2026-11-24",
-        "close": 279.05
+        "close": 278.8349
       },
       {
         "date": "2026-11-25",
-        "close": 273.1
+        "close": 272.8895
       },
       {
         "date": "2026-11-27",
-        "close": 274.96
+        "close": 274.748
       },
       {
         "date": "2026-11-30",
-        "close": 295.16
+        "close": 294.9325
       },
       {
         "date": "2026-12-01",
-        "close": 299.98
+        "close": 299.7488
       },
       {
         "date": "2026-12-02",
-        "close": 291.63
+        "close": 291.4052
       },
       {
         "date": "2026-12-03",
-        "close": 291.71
+        "close": 291.4851
       },
       {
         "date": "2026-12-04",
-        "close": 285.39
+        "close": 285.17
+      },
+      {
+        "date": "2026-12-07",
+        "close": 287.75
+      },
+      {
+        "date": "2026-12-08",
+        "close": 286.8275
       }
     ],
     "Apple": [
@@ -2048,11 +2064,11 @@
       },
       {
         "date": "2025-12-10",
-        "close": 277.8121
+        "close": 277.8122
       },
       {
         "date": "2025-12-11",
-        "close": 277.0647
+        "close": 277.0648
       },
       {
         "date": "2025-12-12",
@@ -2072,7 +2088,7 @@
       },
       {
         "date": "2025-12-18",
-        "close": 271.245
+        "close": 271.2451
       },
       {
         "date": "2025-12-19",
@@ -2108,15 +2124,15 @@
       },
       {
         "date": "2026-01-02",
-        "close": 270.0692
+        "close": 270.0691
       },
       {
         "date": "2026-01-05",
-        "close": 266.3321
+        "close": 266.3322
       },
       {
         "date": "2026-01-06",
-        "close": 261.4492
+        "close": 261.4491
       },
       {
         "date": "2026-01-07",
@@ -2144,7 +2160,7 @@
       },
       {
         "date": "2026-01-15",
-        "close": 257.3136
+        "close": 257.3135
       },
       {
         "date": "2026-01-16",
@@ -2164,7 +2180,7 @@
       },
       {
         "date": "2026-01-23",
-        "close": 247.1788
+        "close": 247.1789
       },
       {
         "date": "2026-01-26",
@@ -2172,7 +2188,7 @@
       },
       {
         "date": "2026-01-27",
-        "close": 257.3734
+        "close": 257.3733
       },
       {
         "date": "2026-01-28",
@@ -2232,7 +2248,7 @@
       },
       {
         "date": "2026-02-18",
-        "close": 263.6787
+        "close": 263.6788
       },
       {
         "date": "2026-02-19",
@@ -2240,7 +2256,7 @@
       },
       {
         "date": "2026-02-20",
-        "close": 263.9082
+        "close": 263.9081
       },
       {
         "date": "2026-02-23",
@@ -2296,7 +2312,7 @@
       },
       {
         "date": "2026-03-12",
-        "close": 255.1105
+        "close": 255.1106
       },
       {
         "date": "2026-03-13",
@@ -2356,7 +2372,7 @@
       },
       {
         "date": "2026-04-02",
-        "close": 255.2701
+        "close": 255.2702
       },
       {
         "date": "2026-04-06",
@@ -2372,7 +2388,7 @@
       },
       {
         "date": "2026-04-09",
-        "close": 259.8285
+        "close": 259.8286
       },
       {
         "date": "2026-04-10",
@@ -2388,11 +2404,11 @@
       },
       {
         "date": "2026-04-15",
-        "close": 265.7535
+        "close": 265.7534
       },
       {
         "date": "2026-04-16",
-        "close": 262.7311
+        "close": 262.7312
       },
       {
         "date": "2026-04-17",
@@ -2400,7 +2416,7 @@
       },
       {
         "date": "2026-04-20",
-        "close": 272.3567
+        "close": 272.3566
       },
       {
         "date": "2026-04-21",
@@ -2420,7 +2436,7 @@
       },
       {
         "date": "2026-04-27",
-        "close": 266.9304
+        "close": 266.9305
       },
       {
         "date": "2026-04-28",
@@ -2436,7 +2452,7 @@
       },
       {
         "date": "2026-05-01",
-        "close": 279.4286
+        "close": 279.4287
       },
       {
         "date": "2026-05-04",
@@ -2448,7 +2464,7 @@
       },
       {
         "date": "2026-05-06",
-        "close": 286.7799
+        "close": 286.78
       },
       {
         "date": "2026-05-07",
@@ -2460,7 +2476,7 @@
       },
       {
         "date": "2026-05-11",
-        "close": 292.2057
+        "close": 292.2058
       },
       {
         "date": "2026-05-12",
@@ -2560,7 +2576,7 @@
       },
       {
         "date": "2026-06-16",
-        "close": 298.7551
+        "close": 298.7552
       },
       {
         "date": "2026-06-17",
@@ -2568,7 +2584,7 @@
       },
       {
         "date": "2026-06-18",
-        "close": 297.5272
+        "close": 297.5271
       },
       {
         "date": "2026-06-22",
@@ -2628,7 +2644,7 @@
       },
       {
         "date": "2026-07-13",
-        "close": 316.7959
+        "close": 316.7958
       },
       {
         "date": "2026-07-14",
@@ -2672,7 +2688,7 @@
       },
       {
         "date": "2026-07-28",
-        "close": 339.529
+        "close": 339.5289
       },
       {
         "date": "2026-07-29",
@@ -3037,6 +3053,14 @@
       {
         "date": "2026-12-04",
         "close": 345.87
+      },
+      {
+        "date": "2026-12-07",
+        "close": 349.46
+      },
+      {
+        "date": "2026-12-08",
+        "close": 352.26
       }
     ]
   },
@@ -4672,6 +4696,13 @@
     "NVIDIA": [
       {
         "company": "NVIDIA",
+        "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+        "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+        "published": "Tue, 08 Dec 2026 16:12:03 GMT",
+        "source_feed": "https://nvidianews.nvidia.com/rss.xml"
+      },
+      {
+        "company": "NVIDIA",
         "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
         "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
         "published": "Mon, 07 Dec 2026 23:05:46 GMT",
@@ -4802,16 +4833,65 @@
         "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
         "published": "Tue, 01 Dec 2026 10:00:05 GMT",
         "source_feed": "https://nvidianews.nvidia.com/rss.xml"
-      },
-      {
-        "company": "NVIDIA",
-        "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-        "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-        "published": "Tue, 01 Dec 2026 10:00:04 GMT",
-        "source_feed": "https://nvidianews.nvidia.com/rss.xml"
       }
     ],
     "Alphabet": [
+      {
+        "company": "Alphabet",
+        "title": "Bringing Nano Banana 3 to Google Flow",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "Create comics with Gemini Notebook.",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.",
+        "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+        "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+        "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
       {
         "company": "Alphabet",
         "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -4895,65 +4975,16 @@
         "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
         "published": "Thu, 03 Dec 2026 09:26:00 +0000",
         "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-        "published": "Wed, 02 Dec 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "See what 14 builders are making with Gemini 4 models",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
-        "published": "Wed, 02 Dec 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
-        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
-        "published": "Wed, 02 Dec 2026 16:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "6 tips to stay safe online and spot modern advertising scams",
-        "url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
-        "published": "Wed, 02 Dec 2026 16:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "4 new updates in the Android 17 December release",
-        "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
-        "published": "Tue, 01 Dec 2026 19:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Create polished videos out of your everyday clips in Google Photos.",
-        "url": "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/",
-        "published": "Tue, 01 Dec 2026 19:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "December Android Drop: Share moments with tap to share, video maker, and more",
-        "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
-        "published": "Tue, 01 Dec 2026 19:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-        "published": "Tue, 01 Dec 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
       }
     ],
     "Apple": [
+      {
+        "company": "Apple",
+        "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+        "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+        "published": "2026-12-08T14:59:21.694Z",
+        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
+      },
       {
         "company": "Apple",
         "title": "Apple reveals the winners of the 2026 App Store Awards",
@@ -5086,16 +5117,16 @@
         "url": "https://www.apple.com/newsroom/2026/10/apple-unveils-new-imac-with-m6/",
         "published": "2026-10-27T12:59:15.245Z",
         "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
-      },
-      {
-        "company": "Apple",
-        "title": "Apple Creator Studio adds powerful new AI features and even more creative tools",
-        "url": "https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/",
-        "published": "2026-10-27T12:58:45.444Z",
-        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
       }
     ],
     "OpenAI": [
+      {
+        "company": "OpenAI",
+        "title": "Millennium expands access to OpenAI models and expertise",
+        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "published": "Tue, 08 Dec 2026 05:00:00 GMT",
+        "source_feed": "https://openai.com/news/rss.xml"
+      },
       {
         "company": "OpenAI",
         "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -5238,15 +5269,15 @@
       },
       {
         "company": "OpenAI",
-        "title": "How iFood scales coding agents across 15,000 repositories",
-        "url": "https://openai.com/business/customer-stories/ifood",
+        "title": "How Intentful uses dots to make more time for growth",
+        "url": "https://openai.com/business/customer-stories/intentful-dots",
         "published": "Tue, 24 Nov 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
       {
         "company": "OpenAI",
-        "title": "How Intentful uses dots to make more time for growth",
-        "url": "https://openai.com/business/customer-stories/intentful-dots",
+        "title": "How iFood scales coding agents across 15,000 repositories",
+        "url": "https://openai.com/business/customer-stories/ifood",
         "published": "Tue, 24 Nov 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
@@ -5308,8 +5339,8 @@
       },
       {
         "company": "OpenAI",
-        "title": "See PR scans in action",
-        "url": "https://openai.com/business/learn/pr-scans-demo",
+        "title": "Explore the Codex Security Plugin",
+        "url": "https://openai.com/business/learn/codex-security-plugin-demo",
         "published": "Thu, 19 Nov 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
@@ -5329,16 +5360,9 @@
       },
       {
         "company": "OpenAI",
-        "title": "Explore the Codex Security Plugin",
-        "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+        "title": "See PR scans in action",
+        "url": "https://openai.com/business/learn/pr-scans-demo",
         "published": "Thu, 19 Nov 2026 00:00:00 GMT",
-        "source_feed": "https://openai.com/news/rss.xml"
-      },
-      {
-        "company": "OpenAI",
-        "title": "The Silent Consensus",
-        "url": "https://openai.com/index/the-silent-consensus",
-        "published": "Wed, 18 Nov 2026 10:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       }
     ]
