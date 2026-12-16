@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-15T13:49:50.909017+00:00",
+  "retrieved_at": "2026-12-16T08:27:37.191274+00:00",
   "companies": {
     "NVIDIA": {
       "ticker": "NVDA",
@@ -34,10 +34,6 @@
   },
   "stocks": {
     "NVIDIA": [
-      {
-        "date": "2025-12-15",
-        "close": 175.5978
-      },
       {
         "date": "2025-12-16",
         "close": 177.0222
@@ -124,7 +120,7 @@
       },
       {
         "date": "2026-01-16",
-        "close": 185.4987
+        "close": 185.4988
       },
       {
         "date": "2026-01-20",
@@ -236,7 +232,7 @@
       },
       {
         "date": "2026-02-27",
-        "close": 176.4942
+        "close": 176.4943
       },
       {
         "date": "2026-03-02",
@@ -316,11 +312,11 @@
       },
       {
         "date": "2026-03-27",
-        "close": 166.8712
+        "close": 166.8713
       },
       {
         "date": "2026-03-30",
-        "close": 164.5304
+        "close": 164.5303
       },
       {
         "date": "2026-03-31",
@@ -380,7 +376,7 @@
       },
       {
         "date": "2026-04-21",
-        "close": 199.1059
+        "close": 199.106
       },
       {
         "date": "2026-04-22",
@@ -444,7 +440,7 @@
       },
       {
         "date": "2026-05-13",
-        "close": 224.9555
+        "close": 224.9554
       },
       {
         "date": "2026-05-14",
@@ -552,7 +548,7 @@
       },
       {
         "date": "2026-06-23",
-        "close": 199.4975
+        "close": 199.4976
       },
       {
         "date": "2026-06-24",
@@ -620,7 +616,7 @@
       },
       {
         "date": "2026-07-17",
-        "close": 202.2601
+        "close": 202.26
       },
       {
         "date": "2026-07-20",
@@ -700,7 +696,7 @@
       },
       {
         "date": "2026-08-14",
-        "close": 224.5494
+        "close": 224.5495
       },
       {
         "date": "2026-08-17",
@@ -1041,10 +1037,6 @@
     ],
     "Alphabet": [
       {
-        "date": "2025-12-15",
-        "close": 307.3845
-      },
-      {
         "date": "2025-12-16",
         "close": 305.739
       },
@@ -1070,7 +1062,7 @@
       },
       {
         "date": "2025-12-24",
-        "close": 313.2385
+        "close": 313.2386
       },
       {
         "date": "2025-12-26",
@@ -1098,11 +1090,11 @@
       },
       {
         "date": "2026-01-06",
-        "close": 313.4879
+        "close": 313.4878
       },
       {
         "date": "2026-01-07",
-        "close": 321.1071
+        "close": 321.1072
       },
       {
         "date": "2026-01-08",
@@ -1114,7 +1106,7 @@
       },
       {
         "date": "2026-01-12",
-        "close": 330.9604
+        "close": 330.9603
       },
       {
         "date": "2026-01-13",
@@ -1126,7 +1118,7 @@
       },
       {
         "date": "2026-01-15",
-        "close": 331.8778
+        "close": 331.8779
       },
       {
         "date": "2026-01-16",
@@ -1154,7 +1146,7 @@
       },
       {
         "date": "2026-01-27",
-        "close": 333.6431
+        "close": 333.643
       },
       {
         "date": "2026-01-28",
@@ -1162,11 +1154,11 @@
       },
       {
         "date": "2026-01-29",
-        "close": 337.333
+        "close": 337.3331
       },
       {
         "date": "2026-01-30",
-        "close": 337.0838
+        "close": 337.0837
       },
       {
         "date": "2026-02-02",
@@ -1178,7 +1170,7 @@
       },
       {
         "date": "2026-02-04",
-        "close": 332.1372
+        "close": 332.1371
       },
       {
         "date": "2026-02-05",
@@ -1186,15 +1178,15 @@
       },
       {
         "date": "2026-02-06",
-        "close": 321.9848
+        "close": 321.9847
       },
       {
         "date": "2026-02-09",
-        "close": 323.4408
+        "close": 323.4409
       },
       {
         "date": "2026-02-10",
-        "close": 317.7164
+        "close": 317.7163
       },
       {
         "date": "2026-02-11",
@@ -1234,7 +1226,7 @@
       },
       {
         "date": "2026-02-25",
-        "close": 312.0517
+        "close": 312.0518
       },
       {
         "date": "2026-02-26",
@@ -1342,7 +1334,7 @@
       },
       {
         "date": "2026-04-06",
-        "close": 299.3874
+        "close": 299.3873
       },
       {
         "date": "2026-04-07",
@@ -1370,7 +1362,7 @@
       },
       {
         "date": "2026-04-15",
-        "close": 336.4428
+        "close": 336.4427
       },
       {
         "date": "2026-04-16",
@@ -1410,7 +1402,7 @@
       },
       {
         "date": "2026-04-29",
-        "close": 349.237
+        "close": 349.2371
       },
       {
         "date": "2026-04-30",
@@ -1470,7 +1462,7 @@
       },
       {
         "date": "2026-05-20",
-        "close": 388.1288
+        "close": 388.1287
       },
       {
         "date": "2026-05-21",
@@ -1526,7 +1518,7 @@
       },
       {
         "date": "2026-06-10",
-        "close": 355.8766
+        "close": 355.8765
       },
       {
         "date": "2026-06-11",
@@ -1534,7 +1526,7 @@
       },
       {
         "date": "2026-06-12",
-        "close": 359.1718
+        "close": 359.1719
       },
       {
         "date": "2026-06-15",
@@ -1650,7 +1642,7 @@
       },
       {
         "date": "2026-07-27",
-        "close": 326.0986
+        "close": 326.0987
       },
       {
         "date": "2026-07-28",
@@ -1714,7 +1706,7 @@
       },
       {
         "date": "2026-08-18",
-        "close": 343.7137
+        "close": 343.7138
       },
       {
         "date": "2026-08-19",
@@ -1722,7 +1714,7 @@
       },
       {
         "date": "2026-08-20",
-        "close": 340.1887
+        "close": 340.1888
       },
       {
         "date": "2026-08-21",
@@ -1742,11 +1734,11 @@
       },
       {
         "date": "2026-08-27",
-        "close": 340.1688
+        "close": 340.1687
       },
       {
         "date": "2026-08-28",
-        "close": 346.1004
+        "close": 346.1003
       },
       {
         "date": "2026-08-31",
@@ -2047,10 +2039,6 @@
     ],
     "Apple": [
       {
-        "date": "2025-12-15",
-        "close": 273.1583
-      },
-      {
         "date": "2025-12-16",
         "close": 273.6566
       },
@@ -2100,7 +2088,7 @@
       },
       {
         "date": "2026-01-05",
-        "close": 266.3321
+        "close": 266.3322
       },
       {
         "date": "2026-01-06",
@@ -2124,7 +2112,7 @@
       },
       {
         "date": "2026-01-13",
-        "close": 260.1436
+        "close": 260.1437
       },
       {
         "date": "2026-01-14",
@@ -2132,7 +2120,7 @@
       },
       {
         "date": "2026-01-15",
-        "close": 257.3135
+        "close": 257.3136
       },
       {
         "date": "2026-01-16",
@@ -2160,7 +2148,7 @@
       },
       {
         "date": "2026-01-27",
-        "close": 257.3734
+        "close": 257.3733
       },
       {
         "date": "2026-01-28",
@@ -2220,7 +2208,7 @@
       },
       {
         "date": "2026-02-18",
-        "close": 263.6787
+        "close": 263.6788
       },
       {
         "date": "2026-02-19",
@@ -2228,7 +2216,7 @@
       },
       {
         "date": "2026-02-20",
-        "close": 263.9082
+        "close": 263.9081
       },
       {
         "date": "2026-02-23",
@@ -2344,7 +2332,7 @@
       },
       {
         "date": "2026-04-02",
-        "close": 255.2701
+        "close": 255.2702
       },
       {
         "date": "2026-04-06",
@@ -2360,7 +2348,7 @@
       },
       {
         "date": "2026-04-09",
-        "close": 259.8285
+        "close": 259.8286
       },
       {
         "date": "2026-04-10",
@@ -2376,11 +2364,11 @@
       },
       {
         "date": "2026-04-15",
-        "close": 265.7535
+        "close": 265.7534
       },
       {
         "date": "2026-04-16",
-        "close": 262.7311
+        "close": 262.7312
       },
       {
         "date": "2026-04-17",
@@ -2408,7 +2396,7 @@
       },
       {
         "date": "2026-04-27",
-        "close": 266.9304
+        "close": 266.9305
       },
       {
         "date": "2026-04-28",
@@ -2448,7 +2436,7 @@
       },
       {
         "date": "2026-05-11",
-        "close": 292.2057
+        "close": 292.2058
       },
       {
         "date": "2026-05-12",
@@ -2548,7 +2536,7 @@
       },
       {
         "date": "2026-06-16",
-        "close": 298.7551
+        "close": 298.7552
       },
       {
         "date": "2026-06-17",
@@ -2556,7 +2544,7 @@
       },
       {
         "date": "2026-06-18",
-        "close": 297.5272
+        "close": 297.5271
       },
       {
         "date": "2026-06-22",
@@ -2616,7 +2604,7 @@
       },
       {
         "date": "2026-07-13",
-        "close": 316.7959
+        "close": 316.7958
       },
       {
         "date": "2026-07-14",
@@ -2660,7 +2648,7 @@
       },
       {
         "date": "2026-07-28",
-        "close": 339.529
+        "close": 339.5289
       },
       {
         "date": "2026-07-29",
@@ -4826,6 +4814,76 @@
     "Alphabet": [
       {
         "company": "Alphabet",
+        "title": "Gemini Decision 2: A frontier decision model",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "published": "Tue, 15 Dec 2026 21:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "A more helpful creative agent in Google Flow",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+        "published": "Tue, 15 Dec 2026 18:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "published": "Tue, 15 Dec 2026 18:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "Introducing Lyria 4 in Google Flow Music",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+        "published": "Tue, 15 Dec 2026 18:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "Announcing the first research projects selected for REPLIQA",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+        "published": "Tue, 15 Dec 2026 18:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+        "published": "Tue, 15 Dec 2026 17:30:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "Helping AI understand people in their own languages and cultures",
+        "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
+        "published": "Tue, 15 Dec 2026 17:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "How scientists really use AI, according to new data",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+        "published": "Tue, 15 Dec 2026 15:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "3 things we learned from 60 million AI interactions",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+        "published": "Tue, 15 Dec 2026 14:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
+        "title": "We’re supporting Georgia’s working forests and building with local timber.",
+        "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/",
+        "published": "Tue, 15 Dec 2026 14:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
         "title": "Meet the new Gemini agent, built to stay steps ahead",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
         "published": "Mon, 14 Dec 2026 17:00:00 +0000",
@@ -4893,79 +4951,16 @@
         "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
         "published": "Thu, 10 Dec 2026 17:00:00 +0000",
         "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "New updates to SynthID Detector",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-        "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "UCP checkout expands across Google and more platforms",
-        "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
-        "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Hand off more to-dos with new connected apps in Gemini.",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-        "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Playground is expanding to more countries and languages around the world.",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-        "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "The American Medical Association brings our AI training to healthcare professionals.",
-        "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
-        "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Spark new demand in 2027 with December’s Demand Gen Drop.",
-        "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
-        "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Our work with the Farm Bureau to support U.S. farmers",
-        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-        "published": "Thu, 10 Dec 2026 16:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Our latest fraud and scams advisory",
-        "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
-        "published": "Thu, 10 Dec 2026 16:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
-        "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
-        "published": "Thu, 10 Dec 2026 14:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "How we’re supporting a quantum-ready workforce in Illinois.",
-        "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/",
-        "published": "Thu, 10 Dec 2026 12:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
       }
     ],
     "Apple": [
+      {
+        "company": "Apple",
+        "title": "Apple Music introduces Selfie Sing",
+        "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+        "published": "2026-12-15T14:59:07.243Z",
+        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
+      },
       {
         "company": "Apple",
         "title": "Apple begins Mac mini final assembly in Houston",
@@ -5098,16 +5093,37 @@
         "url": "https://www.apple.com/newsroom/2026/11/olivia-dean-is-apple-musics-artist-of-the-year-for-2026/",
         "published": "2026-11-09T15:59:09.485Z",
         "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
-      },
-      {
-        "company": "Apple",
-        "title": "Redesigned Health app expands language support",
-        "url": "https://www.apple.com/newsroom/2026/11/redesigned-health-app-expands-language-support/",
-        "published": "2026-11-03T18:24:58.012Z",
-        "source_feed": "https://www.apple.com/newsroom/rss-feed.rss"
       }
     ],
     "OpenAI": [
+      {
+        "company": "OpenAI",
+        "title": "The judgement bubble",
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+        "source_feed": "https://openai.com/news/rss.xml"
+      },
+      {
+        "company": "OpenAI",
+        "title": "Dynamic Weird Machine Programming",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+        "source_feed": "https://openai.com/news/rss.xml"
+      },
+      {
+        "company": "OpenAI",
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "url": "https://openai.com/index/enterprise-ai-in-2027",
+        "published": "Tue, 15 Dec 2026 06:00:00 GMT",
+        "source_feed": "https://openai.com/news/rss.xml"
+      },
+      {
+        "company": "OpenAI",
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "source_feed": "https://openai.com/news/rss.xml"
+      },
       {
         "company": "OpenAI",
         "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -5138,8 +5154,8 @@
       },
       {
         "company": "OpenAI",
-        "title": "How teams across MIXI build software with Codex",
-        "url": "https://openai.com/business/customer-stories/mixi-codex",
+        "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
         "published": "Mon, 14 Dec 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
@@ -5152,8 +5168,8 @@
       },
       {
         "company": "OpenAI",
-        "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-        "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+        "title": "How teams across MIXI build software with Codex",
+        "url": "https://openai.com/business/customer-stories/mixi-codex",
         "published": "Mon, 14 Dec 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
@@ -5323,34 +5339,6 @@
         "title": "Momentic builds software tests that adapt as products change",
         "url": "https://openai.com/business/customer-stories/momentic",
         "published": "Wed, 02 Dec 2026 00:00:00 GMT",
-        "source_feed": "https://openai.com/news/rss.xml"
-      },
-      {
-        "company": "OpenAI",
-        "title": "Bringing dots to more people in ChatGPT",
-        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-        "published": "Wed, 02 Dec 2026 00:00:00 GMT",
-        "source_feed": "https://openai.com/news/rss.xml"
-      },
-      {
-        "company": "OpenAI",
-        "title": "OpenAI and AWS expand partnership at re:Invent",
-        "url": "https://openai.com/index/openai-aws-reinvent-2026",
-        "published": "Tue, 01 Dec 2026 16:30:00 GMT",
-        "source_feed": "https://openai.com/news/rss.xml"
-      },
-      {
-        "company": "OpenAI",
-        "title": "Netomi unlocks the agentic web for the enterprise",
-        "url": "https://openai.com/business/customer-stories/netomi-2026",
-        "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-        "source_feed": "https://openai.com/news/rss.xml"
-      },
-      {
-        "company": "OpenAI",
-        "title": "People must remain in control of the future",
-        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-        "published": "Mon, 30 Nov 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       }
     ]
