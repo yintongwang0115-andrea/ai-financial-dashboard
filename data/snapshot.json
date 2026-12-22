@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-22T00:21:04.812106+00:00",
+  "retrieved_at": "2026-12-22T13:49:49.465140+00:00",
   "companies": {
     "NVIDIA": {
       "ticker": "NVDA",
@@ -36,7 +36,7 @@
     "NVIDIA": [
       {
         "date": "2025-12-22",
-        "close": 182.9687
+        "close": 182.9688
       },
       {
         "date": "2025-12-23",
@@ -100,7 +100,7 @@
       },
       {
         "date": "2026-01-15",
-        "close": 186.3155
+        "close": 186.3156
       },
       {
         "date": "2026-01-16",
@@ -300,7 +300,7 @@
       },
       {
         "date": "2026-03-30",
-        "close": 164.5303
+        "close": 164.5304
       },
       {
         "date": "2026-03-31",
@@ -360,7 +360,7 @@
       },
       {
         "date": "2026-04-21",
-        "close": 199.106
+        "close": 199.1059
       },
       {
         "date": "2026-04-22",
@@ -372,7 +372,7 @@
       },
       {
         "date": "2026-04-24",
-        "close": 207.4634
+        "close": 207.4635
       },
       {
         "date": "2026-04-27",
@@ -404,7 +404,7 @@
       },
       {
         "date": "2026-05-06",
-        "close": 207.0251
+        "close": 207.0252
       },
       {
         "date": "2026-05-07",
@@ -532,7 +532,7 @@
       },
       {
         "date": "2026-06-23",
-        "close": 199.4976
+        "close": 199.4975
       },
       {
         "date": "2026-06-24",
@@ -600,7 +600,7 @@
       },
       {
         "date": "2026-07-17",
-        "close": 202.26
+        "close": 202.2601
       },
       {
         "date": "2026-07-20",
@@ -680,7 +680,7 @@
       },
       {
         "date": "2026-08-14",
-        "close": 224.5495
+        "close": 224.5494
       },
       {
         "date": "2026-08-17",
@@ -1054,7 +1054,7 @@
       },
       {
         "date": "2025-12-26",
-        "close": 312.6602
+        "close": 312.6601
       },
       {
         "date": "2025-12-29",
@@ -1086,7 +1086,7 @@
       },
       {
         "date": "2026-01-08",
-        "close": 324.5577
+        "close": 324.5578
       },
       {
         "date": "2026-01-09",
@@ -1106,7 +1106,7 @@
       },
       {
         "date": "2026-01-15",
-        "close": 331.8779
+        "close": 331.8778
       },
       {
         "date": "2026-01-16",
@@ -1142,7 +1142,7 @@
       },
       {
         "date": "2026-01-29",
-        "close": 337.3331
+        "close": 337.333
       },
       {
         "date": "2026-01-30",
@@ -1162,11 +1162,11 @@
       },
       {
         "date": "2026-02-05",
-        "close": 330.3521
+        "close": 330.352
       },
       {
         "date": "2026-02-06",
-        "close": 321.9848
+        "close": 321.9847
       },
       {
         "date": "2026-02-09",
@@ -1218,7 +1218,7 @@
       },
       {
         "date": "2026-02-26",
-        "close": 306.5467
+        "close": 306.5468
       },
       {
         "date": "2026-02-27",
@@ -1226,7 +1226,7 @@
       },
       {
         "date": "2026-03-02",
-        "close": 305.6891
+        "close": 305.689
       },
       {
         "date": "2026-03-03",
@@ -1238,7 +1238,7 @@
       },
       {
         "date": "2026-03-05",
-        "close": 300.0643
+        "close": 300.0644
       },
       {
         "date": "2026-03-06",
@@ -1374,7 +1374,7 @@
       },
       {
         "date": "2026-04-23",
-        "close": 338.2093
+        "close": 338.2092
       },
       {
         "date": "2026-04-24",
@@ -1398,7 +1398,7 @@
       },
       {
         "date": "2026-05-01",
-        "close": 384.9152
+        "close": 384.9153
       },
       {
         "date": "2026-05-04",
@@ -1474,7 +1474,7 @@
       },
       {
         "date": "2026-05-29",
-        "close": 379.5759
+        "close": 379.576
       },
       {
         "date": "2026-06-01",
@@ -1490,7 +1490,7 @@
       },
       {
         "date": "2026-06-04",
-        "close": 371.4424
+        "close": 371.4423
       },
       {
         "date": "2026-06-05",
@@ -1506,7 +1506,7 @@
       },
       {
         "date": "2026-06-10",
-        "close": 355.8765
+        "close": 355.8766
       },
       {
         "date": "2026-06-11",
@@ -1514,7 +1514,7 @@
       },
       {
         "date": "2026-06-12",
-        "close": 359.1719
+        "close": 359.1718
       },
       {
         "date": "2026-06-15",
@@ -1630,7 +1630,7 @@
       },
       {
         "date": "2026-07-27",
-        "close": 326.0987
+        "close": 326.0986
       },
       {
         "date": "2026-07-28",
@@ -1694,7 +1694,7 @@
       },
       {
         "date": "2026-08-18",
-        "close": 343.7138
+        "close": 343.7137
       },
       {
         "date": "2026-08-19",
@@ -1702,7 +1702,7 @@
       },
       {
         "date": "2026-08-20",
-        "close": 340.1888
+        "close": 340.1887
       },
       {
         "date": "2026-08-21",
@@ -1722,11 +1722,11 @@
       },
       {
         "date": "2026-08-27",
-        "close": 340.1687
+        "close": 340.1688
       },
       {
         "date": "2026-08-28",
-        "close": 346.1003
+        "close": 346.1004
       },
       {
         "date": "2026-08-31",
@@ -2084,7 +2084,7 @@
       },
       {
         "date": "2026-01-06",
-        "close": 261.4491
+        "close": 261.4492
       },
       {
         "date": "2026-01-07",
@@ -2104,7 +2104,7 @@
       },
       {
         "date": "2026-01-13",
-        "close": 260.1436
+        "close": 260.1437
       },
       {
         "date": "2026-01-14",
@@ -2112,7 +2112,7 @@
       },
       {
         "date": "2026-01-15",
-        "close": 257.3135
+        "close": 257.3136
       },
       {
         "date": "2026-01-16",
@@ -2132,7 +2132,7 @@
       },
       {
         "date": "2026-01-23",
-        "close": 247.1789
+        "close": 247.1788
       },
       {
         "date": "2026-01-26",
@@ -5131,6 +5131,13 @@
       },
       {
         "company": "OpenAI",
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "source_feed": "https://openai.com/news/rss.xml"
+      },
+      {
+        "company": "OpenAI",
         "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
         "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
         "published": "Mon, 21 Dec 2026 00:00:00 GMT",
@@ -5159,8 +5166,8 @@
       },
       {
         "company": "OpenAI",
-        "title": "Market beyond your means",
-        "url": "https://openai.com/index/market-beyond-your-means",
+        "title": "From better models to faster inference with Etched",
+        "url": "https://openai.com/index/faster-inference-with-etched",
         "published": "Fri, 18 Dec 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
@@ -5173,15 +5180,15 @@
       },
       {
         "company": "OpenAI",
-        "title": "From better models to faster inference with Etched",
-        "url": "https://openai.com/index/faster-inference-with-etched",
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
         "published": "Fri, 18 Dec 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
       {
         "company": "OpenAI",
-        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "title": "Market beyond your means",
+        "url": "https://openai.com/index/market-beyond-your-means",
         "published": "Fri, 18 Dec 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
@@ -5215,15 +5222,15 @@
       },
       {
         "company": "OpenAI",
-        "title": "Dynamic Weird Machine Programming",
-        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "title": "The judgement bubble",
+        "url": "https://openai.com/index/the-judgement-bubble",
         "published": "Tue, 15 Dec 2026 18:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
       {
         "company": "OpenAI",
-        "title": "The judgement bubble",
-        "url": "https://openai.com/index/the-judgement-bubble",
+        "title": "Dynamic Weird Machine Programming",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
         "published": "Tue, 15 Dec 2026 18:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
@@ -5271,15 +5278,15 @@
       },
       {
         "company": "OpenAI",
-        "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+        "title": "How teams across MIXI build software with Codex",
+        "url": "https://openai.com/business/customer-stories/mixi-codex",
         "published": "Mon, 14 Dec 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
       {
         "company": "OpenAI",
-        "title": "How teams across MIXI build software with Codex",
-        "url": "https://openai.com/business/customer-stories/mixi-codex",
+        "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
         "published": "Mon, 14 Dec 2026 00:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       },
@@ -5344,13 +5351,6 @@
         "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
         "url": "https://openai.com/index/violence-interventions-in-chatgpt",
         "published": "Wed, 09 Dec 2026 18:00:00 GMT",
-        "source_feed": "https://openai.com/news/rss.xml"
-      },
-      {
-        "company": "OpenAI",
-        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-        "published": "Wed, 09 Dec 2026 16:00:00 GMT",
         "source_feed": "https://openai.com/news/rss.xml"
       }
     ]
