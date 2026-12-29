@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-29T01:43:11.479380+00:00",
+  "retrieved_at": "2026-12-29T14:52:03.631880+00:00",
   "companies": {
     "NVIDIA": {
       "ticker": "NVDA",
@@ -68,7 +68,7 @@
       },
       {
         "date": "2026-01-09",
-        "close": 184.1341
+        "close": 184.1342
       },
       {
         "date": "2026-01-12",
@@ -88,7 +88,7 @@
       },
       {
         "date": "2026-01-16",
-        "close": 185.4988
+        "close": 185.4987
       },
       {
         "date": "2026-01-20",
@@ -136,7 +136,7 @@
       },
       {
         "date": "2026-02-04",
-        "close": 173.506
+        "close": 173.5061
       },
       {
         "date": "2026-02-05",
@@ -284,7 +284,7 @@
       },
       {
         "date": "2026-03-30",
-        "close": 164.5303
+        "close": 164.5304
       },
       {
         "date": "2026-03-31",
@@ -344,7 +344,7 @@
       },
       {
         "date": "2026-04-21",
-        "close": 199.106
+        "close": 199.1059
       },
       {
         "date": "2026-04-22",
@@ -356,7 +356,7 @@
       },
       {
         "date": "2026-04-24",
-        "close": 207.4634
+        "close": 207.4635
       },
       {
         "date": "2026-04-27",
@@ -388,7 +388,7 @@
       },
       {
         "date": "2026-05-06",
-        "close": 207.0251
+        "close": 207.0252
       },
       {
         "date": "2026-05-07",
@@ -516,7 +516,7 @@
       },
       {
         "date": "2026-06-23",
-        "close": 199.4976
+        "close": 199.4975
       },
       {
         "date": "2026-06-24",
@@ -584,7 +584,7 @@
       },
       {
         "date": "2026-07-17",
-        "close": 202.26
+        "close": 202.2601
       },
       {
         "date": "2026-07-20",
@@ -664,7 +664,7 @@
       },
       {
         "date": "2026-08-14",
-        "close": 224.5495
+        "close": 224.5494
       },
       {
         "date": "2026-08-17",
@@ -1033,6 +1033,14 @@
       {
         "date": "2026-12-24",
         "close": 141.83
+      },
+      {
+        "date": "2026-12-28",
+        "close": 141.85
+      },
+      {
+        "date": "2026-12-29",
+        "close": 141.48
       }
     ],
     "Alphabet": [
@@ -1062,7 +1070,7 @@
       },
       {
         "date": "2026-01-07",
-        "close": 321.1072
+        "close": 321.1071
       },
       {
         "date": "2026-01-08",
@@ -1086,7 +1094,7 @@
       },
       {
         "date": "2026-01-15",
-        "close": 331.8779
+        "close": 331.8778
       },
       {
         "date": "2026-01-16",
@@ -1126,7 +1134,7 @@
       },
       {
         "date": "2026-01-30",
-        "close": 337.0837
+        "close": 337.0838
       },
       {
         "date": "2026-02-02",
@@ -1142,11 +1150,11 @@
       },
       {
         "date": "2026-02-05",
-        "close": 330.3521
+        "close": 330.352
       },
       {
         "date": "2026-02-06",
-        "close": 321.9847
+        "close": 321.9848
       },
       {
         "date": "2026-02-09",
@@ -1154,7 +1162,7 @@
       },
       {
         "date": "2026-02-10",
-        "close": 317.7163
+        "close": 317.7164
       },
       {
         "date": "2026-02-11",
@@ -1162,7 +1170,7 @@
       },
       {
         "date": "2026-02-12",
-        "close": 308.1624
+        "close": 308.1623
       },
       {
         "date": "2026-02-13",
@@ -1182,7 +1190,7 @@
       },
       {
         "date": "2026-02-20",
-        "close": 314.1262
+        "close": 314.1261
       },
       {
         "date": "2026-02-23",
@@ -1194,11 +1202,11 @@
       },
       {
         "date": "2026-02-25",
-        "close": 312.0518
+        "close": 312.0517
       },
       {
         "date": "2026-02-26",
-        "close": 306.5467
+        "close": 306.5468
       },
       {
         "date": "2026-02-27",
@@ -1218,7 +1226,7 @@
       },
       {
         "date": "2026-03-05",
-        "close": 300.0644
+        "close": 300.0643
       },
       {
         "date": "2026-03-06",
@@ -1262,7 +1270,7 @@
       },
       {
         "date": "2026-03-20",
-        "close": 300.3953
+        "close": 300.3954
       },
       {
         "date": "2026-03-23",
@@ -1306,7 +1314,7 @@
       },
       {
         "date": "2026-04-07",
-        "close": 304.8464
+        "close": 304.8463
       },
       {
         "date": "2026-04-08",
@@ -1358,7 +1366,7 @@
       },
       {
         "date": "2026-04-24",
-        "close": 343.7081
+        "close": 343.7082
       },
       {
         "date": "2026-04-27",
@@ -1370,7 +1378,7 @@
       },
       {
         "date": "2026-04-29",
-        "close": 349.2371
+        "close": 349.237
       },
       {
         "date": "2026-04-30",
@@ -1378,7 +1386,7 @@
       },
       {
         "date": "2026-05-01",
-        "close": 384.9153
+        "close": 384.9152
       },
       {
         "date": "2026-05-04",
@@ -1458,7 +1466,7 @@
       },
       {
         "date": "2026-06-01",
-        "close": 375.614
+        "close": 375.6139
       },
       {
         "date": "2026-06-02",
@@ -1466,7 +1474,7 @@
       },
       {
         "date": "2026-06-03",
-        "close": 358.2688
+        "close": 358.2689
       },
       {
         "date": "2026-06-04",
@@ -2035,6 +2043,14 @@
       {
         "date": "2026-12-24",
         "close": 292.91
+      },
+      {
+        "date": "2026-12-28",
+        "close": 290.16
+      },
+      {
+        "date": "2026-12-29",
+        "close": 288.06
       }
     ],
     "Apple": [
@@ -2048,7 +2064,7 @@
       },
       {
         "date": "2025-12-31",
-        "close": 270.9161
+        "close": 270.9162
       },
       {
         "date": "2026-01-02",
@@ -2060,7 +2076,7 @@
       },
       {
         "date": "2026-01-06",
-        "close": 261.4491
+        "close": 261.4492
       },
       {
         "date": "2026-01-07",
@@ -2080,7 +2096,7 @@
       },
       {
         "date": "2026-01-13",
-        "close": 260.1436
+        "close": 260.1437
       },
       {
         "date": "2026-01-14",
@@ -2088,7 +2104,7 @@
       },
       {
         "date": "2026-01-15",
-        "close": 257.3135
+        "close": 257.3136
       },
       {
         "date": "2026-01-16",
@@ -3037,6 +3053,14 @@
       {
         "date": "2026-12-24",
         "close": 345.67
+      },
+      {
+        "date": "2026-12-28",
+        "close": 343.76
+      },
+      {
+        "date": "2026-12-29",
+        "close": 343.63
       }
     ]
   },
@@ -4814,6 +4838,13 @@
     "Alphabet": [
       {
         "company": "Alphabet",
+        "title": "Unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "published": "Tue, 29 Dec 2026 14:00:00 +0000",
+        "source_feed": "https://blog.google/rss/"
+      },
+      {
+        "company": "Alphabet",
         "title": "6 ways to stick to your 2027 resolutions with Search",
         "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
         "published": "Mon, 28 Dec 2026 16:00:00 +0000",
@@ -4943,13 +4974,6 @@
         "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
         "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
         "published": "Wed, 16 Dec 2026 20:00:00 +0000",
-        "source_feed": "https://blog.google/rss/"
-      },
-      {
-        "company": "Alphabet",
-        "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
-        "published": "Wed, 16 Dec 2026 18:00:00 +0000",
         "source_feed": "https://blog.google/rss/"
       }
     ],
